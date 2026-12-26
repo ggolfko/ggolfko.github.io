@@ -1,0 +1,84 @@
+%PDF-1.4
+%ASCII-PDF
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 5669 >>
+stream
+BT /F2 23 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 793 Tm (KITTI ONTHONG) Tj ET
+BT /F2 10.6 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 763 Tm (SENIOR SOFTWARE ENGINEER | BACKEND SYSTEMS & AI APPLICATIONS) Tj ET
+BT /F1 8.7 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 747.4 Tm (Bangkok, Thailand  |  golf.koz@gmail.com  |  github.com/ggolfko) Tj ET
+BT /F1 8.7 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 733.6999999999999 Tm (linkedin.com/in/kitti-onthong-b91990114  |  portfolio.galaclab.com) Tj ET
+BT /F2 10 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 706.9999999999999 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.76 0.8 0.83 RG 0.65 w 44 692.9999999999999 m 551 692.9999999999999 l S
+BT /F1 9 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 681.9999999999999 Tm (Software engineer with 9+ years of experience developing backend services, web applications, system) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 667.9999999999999 Tm (integrations and internal tools. Primary focus on TypeScript, Node.js, NestJS, PostgreSQL and practical) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 653.9999999999999 Tm (system design, with experience in Docker, CI/CD, automated testing and production support. More recently) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 639.9999999999999 Tm (extending this background with hands-on AI workflow and application engineering.) Tj ET
+BT /F2 10 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 611.9999999999999 Tm (TECHNICAL SKILLS) Tj ET
+0.76 0.8 0.83 RG 0.65 w 44 597.9999999999999 m 551 597.9999999999999 l S
+BT /F1 8.5 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 586.9999999999999 Tm (Backend: TypeScript, JavaScript, Node.js, NestJS, REST APIs, WebSockets, API integration) Tj ET
+BT /F1 8.5 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 573.4999999999999 Tm (Frontend: Next.js, React, Angular, Nuxt.js) Tj ET
+BT /F1 8.5 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 559.9999999999999 Tm (Databases: PostgreSQL, MySQL, MongoDB, Redis) Tj ET
+BT /F1 8.5 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 546.4999999999999 Tm (Delivery: Docker, Nginx, Cloudflare, DigitalOcean, GitHub Actions, CI/CD, automated testing) Tj ET
+BT /F1 8.5 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 532.9999999999999 Tm (AI Projects: LLM integration, structured outputs, workflow orchestration, evaluation) Tj ET
+BT /F2 10 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 510.4999999999999 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.76 0.8 0.83 RG 0.65 w 44 496.4999999999999 m 551 496.4999999999999 l S
+BT /F2 10.2 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 485.4999999999999 Tm (TWF Agency   |   Full-Stack Developer / Backend Engineer   |   Dec 2019 - Present) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 470.2999999999999 Tm (- Developed backend services, APIs, admin tools and integrations for internal and customer-facing) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 456.5499999999999 Tm (  business applications.) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 440.7999999999999 Tm (- Worked on API design, PostgreSQL/MySQL data models, operational workflows, registration and reporting) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 427.0499999999999 Tm (  functionality.) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 411.2999999999999 Tm (- Coordinated frontend/backend implementation and supported handovers, deployment, regression checks) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 397.5499999999999 Tm (  and issue resolution.) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 381.7999999999999 Tm (- Used Docker, CI/CD and automated testing to support dependable delivery and maintenance.) Tj ET
+BT /F2 10.2 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 361.0499999999999 Tm (PIC Phuket   |   Developer   |   Mar 2017 - Dec 2019) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 345.8499999999999 Tm (- Developed web and business application features across frontend, backend and data layers.) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 330.0999999999999 Tm (- Translated business requirements into operational tools, customer-facing workflows and integrations.) Tj ET
+BT /F2 10 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 305.3499999999999 Tm (SELECTED ENGINEERING WORK) Tj ET
+0.76 0.8 0.83 RG 0.65 w 44 291.3499999999999 m 551 291.3499999999999 l S
+BT /F2 10.2 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 280.3499999999999 Tm (Business Operations & Campaign Systems   |   Professional work) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 265.1499999999999 Tm (- Built and maintained integration and administration features for registration, verification, rewards) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 251.39999999999992 Tm (  and reporting.) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 235.64999999999992 Tm (- Contributed to API, database and validation flows supporting ongoing business operations.) Tj ET
+BT /F2 10.2 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 214.89999999999992 Tm (MiAI - AI Workflow & Orchestration Platform   |   Engineering project / local staging) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 199.69999999999993 Tm (- Developing LLM integrations, workflow orchestration, structured output validation and evaluation) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 185.94999999999993 Tm (  using TypeScript/NestJS.) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 170.19999999999993 Tm (- Exploring reliability, recovery, usage controls and traceability through focused automated testing;) Tj ET
+BT /F1 8.75 Tf 0.09 0.14 0.19 rg 1 0 0 1 48 156.44999999999993 Tm (  not a production rollout.) Tj ET
+BT /F2 10 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 131.69999999999993 Tm (LANGUAGES) Tj ET
+0.76 0.8 0.83 RG 0.65 w 44 117.69999999999993 m 551 117.69999999999993 l S
+BT /F1 9 Tf 0.09 0.14 0.19 rg 1 0 0 1 44 106.69999999999993 Tm (Thai - Native    |    English - Professional Working Proficiency) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (Kitti Onthong - Senior Software Engineer Resume) /Author (Kitti Onthong) /Creator (Galaclab Portfolio) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000020 00000 n 
+0000000069 00000 n 
+0000000126 00000 n 
+0000000262 00000 n 
+0000000359 00000 n 
+0000000461 00000 n 
+0000006181 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+6313
+%%EOF
